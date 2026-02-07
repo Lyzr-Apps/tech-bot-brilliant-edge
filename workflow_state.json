@@ -1,0 +1,73 @@
+{
+  "workflow_name": "TechBot Research & Documentation Hub",
+  "created_at": "2026-02-07",
+  "architecture_pattern": "Manager-Subagent + Independent Agent (Hybrid)",
+  "agents": {
+    "manager": {
+      "agent_id": "6987106995ac4b14be0039e5",
+      "name": "Research Coordinator",
+      "type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "managed_agents": [
+        "6987100736278c48a899e751",
+        "6987101f9d07c5048efb4c88",
+        "6987104e95ac4b14be0039de"
+      ]
+    },
+    "sub_agents": [
+      {
+        "agent_id": "6987100736278c48a899e751",
+        "name": "Tech Discovery Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "Search web for latest bots, AI tools, and tech innovations"
+      },
+      {
+        "agent_id": "6987101f9d07c5048efb4c88",
+        "name": "Test Documentation Agent",
+        "type": "sub_agent",
+        "provider": "Anthropic",
+        "model": "claude-sonnet-4-5",
+        "purpose": "Structure test results and performance observations"
+      },
+      {
+        "agent_id": "6987104e95ac4b14be0039de",
+        "name": "Link Aggregator Agent",
+        "type": "sub_agent",
+        "provider": "Perplexity",
+        "model": "sonar-pro",
+        "purpose": "Collect documentation, GitHub repos, and resources"
+      }
+    ],
+    "independent_agents": [
+      {
+        "agent_id": "69871095fab98c022744c8bf",
+        "name": "Description Generator Agent",
+        "type": "independent",
+        "provider": "OpenAI",
+        "model": "gpt-4.1",
+        "purpose": "Generate YouTube video descriptions",
+        "trigger": "Separate trigger on Review Screen"
+      }
+    ]
+  },
+  "workflow_files": {
+    "workflow_definition": "/app/nextjs-project/workflow.json",
+    "response_schemas": [
+      "/app/nextjs-project/response_schemas/tech_discovery_agent_response.json",
+      "/app/nextjs-project/response_schemas/test_documentation_agent_response.json",
+      "/app/nextjs-project/response_schemas/link_aggregator_agent_response.json",
+      "/app/nextjs-project/response_schemas/research_coordinator_response.json",
+      "/app/nextjs-project/response_schemas/description_generator_agent_response.json"
+    ]
+  },
+  "all_agent_ids": [
+    "6987106995ac4b14be0039e5",
+    "6987100736278c48a899e751",
+    "6987101f9d07c5048efb4c88",
+    "6987104e95ac4b14be0039de",
+    "69871095fab98c022744c8bf"
+  ]
+}

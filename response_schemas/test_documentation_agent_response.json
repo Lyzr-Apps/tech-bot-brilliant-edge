@@ -1,0 +1,156 @@
+{
+  "agent_name": "Test Documentation Agent",
+  "agent_id": "6987101f9d07c5048efb4c88",
+  "agent_purpose": "test_documentation",
+  "description": "Structures test results, system requirements, installation steps, and performance observations into comprehensive documentation",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "tool_tested": "string",
+      "test_date": "string",
+      "system_requirements": {
+        "hardware": [
+          "string"
+        ],
+        "software": [
+          "string"
+        ],
+        "other": [
+          "string"
+        ]
+      },
+      "installation_steps": [
+        "string"
+      ],
+      "configuration": [
+        "string"
+      ],
+      "performance_metrics": {
+        "speed": "string",
+        "resource_usage": "string",
+        "reliability": "string"
+      },
+      "test_results": {
+        "successes": [
+          "string"
+        ],
+        "failures": [
+          "string"
+        ],
+        "edge_cases": [
+          "string"
+        ]
+      },
+      "issues_bugs": [
+        "string"
+      ],
+      "user_experience": {
+        "ease_of_use": "string",
+        "learning_curve": "string",
+        "documentation_quality": "string"
+      },
+      "recommendations": [
+        "string"
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "tool_tested": "Example Bot/Tool Name",
+      "test_date": "2024-01-XX",
+      "system_requirements": {
+        "hardware": [
+          "Minimum 4GB RAM recommended",
+          "2GB free disk space",
+          "Stable internet connection (minimum 5 Mbps)"
+        ],
+        "software": [
+          "Node.js v16.x or higher",
+          "Python 3.8+",
+          "Docker (optional but recommended)"
+        ],
+        "other": [
+          "API key or authentication credentials",
+          "Admin access for certain features"
+        ]
+      },
+      "installation_steps": [
+        "1. Clone the repository from GitHub or download the package",
+        "2. Install dependencies using npm install or pip install -r requirements.txt",
+        "3. Configure environment variables in .env file",
+        "4. Run initialization script: npm run setup or python setup.py",
+        "5. Start the application: npm start or python main.py",
+        "6. Verify installation by accessing localhost:3000 or running test suite"
+      ],
+      "configuration": [
+        "Set API keys in environment variables or config file",
+        "Configure database connection strings",
+        "Adjust rate limits and timeout settings as needed",
+        "Enable/disable optional features via configuration flags"
+      ],
+      "performance_metrics": {
+        "speed": "Response time averaged 200-500ms under normal load. Batch operations completed in 2-5 seconds for typical datasets.",
+        "resource_usage": "CPU usage: 5-15% during idle, 30-50% under load. RAM: ~200MB baseline, up to 500MB with heavy usage. Minimal disk I/O.",
+        "reliability": "Stable during 24-hour test period. No crashes or memory leaks detected. Successfully handled 10,000+ requests without degradation."
+      },
+      "test_results": {
+        "successes": [
+          "Core functionality worked as expected",
+          "API endpoints responded correctly to valid requests",
+          "Error handling gracefully managed invalid inputs",
+          "Integration with external services functioned properly",
+          "Documentation examples were accurate and reproducible"
+        ],
+        "failures": [
+          "Timeout issues with very large file uploads (>100MB)",
+          "Limited support for concurrent operations",
+          "Some edge case scenarios not handled properly"
+        ],
+        "edge_cases": [
+          "Empty input handling needs improvement",
+          "Unicode and special character support is inconsistent",
+          "Performance degrades significantly with datasets >10,000 items"
+        ]
+      },
+      "issues_bugs": [
+        "Bug #1: Application crashes when receiving malformed JSON in specific endpoint",
+        "Bug #2: Memory leak detected during prolonged sessions (>6 hours)",
+        "Issue #3: Unclear error messages for authentication failures",
+        "Issue #4: Missing validation for certain input fields",
+        "Issue #5: Documentation outdated for version 2.x features"
+      ],
+      "user_experience": {
+        "ease_of_use": "8/10 - Intuitive interface with clear workflow. Some advanced features require consulting documentation.",
+        "learning_curve": "Moderate - Basic operations can be performed within 30 minutes. Mastery of advanced features requires 2-3 hours of exploration and practice.",
+        "documentation_quality": "7/10 - Good coverage of core features with examples. Some sections lack detail, and troubleshooting guide could be expanded."
+      },
+      "recommendations": [
+        "Implement input validation for all user-facing fields",
+        "Add comprehensive logging for debugging purposes",
+        "Consider implementing retry logic for network operations",
+        "Optimize performance for large dataset handling",
+        "Update documentation to reflect current version features",
+        "Add automated testing suite for regression prevention",
+        "Provide more detailed error messages with suggested solutions"
+      ],
+      "summary": "Overall, the tool performed well for standard use cases with good reliability and reasonable performance. The installation process was straightforward, and core functionality met expectations. However, there are notable issues with edge case handling, performance at scale, and some bugs that should be addressed. The user experience is generally positive, though documentation improvements would enhance adoption. Recommended for production use with the understanding that edge cases may require workarounds."
+    },
+    "metadata": {
+      "agent_name": "Test Documentation Agent",
+      "timestamp": "2024-12-19T10:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:18:46.434444",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "raw_text": "```json\n{\n  \"status\": \"success\",\n  \"result\": {\n    \"tool_tested\": \"Discord Bot (discord.js)\",\n    \"test_date\": \"2024\",\n    \"system_requirements\": {\n      \"hardware\": [\n        \"Minimum 16GB RAM (tested configuration)\",\n        \"Multi-core CPU recommended for concurrent user handling\",\n        \"Stable internet connection required\"\n      ],\n      \"software\": [\n        \"Ubuntu 22.04 LTS (tested environment)\",\n        \"Node.js (version not specified - recommend LTS version)\",\n        \"npm package manager\",\n        \"discord.js library\"\n      ],\n      \"other\": [\n        \"Discord Bot Token (from Discord Developer Portal)\",\n        \"Discord Server with appropriate bot permissions\",\n        \"Port access for WebSocket connections\"\n      ]\n    },\n    \"installation_steps\": [\n      \"Ensure Node.js and npm are installed on Ubuntu 22.04\",\n      \"Create project directory for the Discord bot\",\n      \"Initialize npm project with 'npm init'\",\n      \"Run 'npm install discord.js' to install the Discord.js library\",\n      \"Configure bot token in environment variables or config file\",\n      \"Create main bot file with Discord client initialization\",\n      \"Set up event handlers and command structure\",\n      \"Test bot connection before deployment\"\n    ],\n    \"configuration\": [\n      \"Set Discord bot token as environment variable\",\n      \"Configure bot intents (Gateway Intents) based on required functionality\",\n      \"Set up command prefix or slash commands\",\n      \"Configure permission levels and role-based access\",\n      \"Adjust rate limiting and API request handling\",\n      \"Configure logging level for debugging and monitoring\"\n    ],\n    \"performance_metrics\": {\n      \"speed\": \"Response time under 100ms - excellent latency performance. Bot demonstrates quick command processing and message handling.\",\n      \"resource_usage\": \"System tested with 16GB RAM. Resource usage appears efficient for handling concurrent operations. Specific CPU and memory consumption metrics not provided.\",\n      \"reliability\": \"Successfully handles 50 concurrent users smoothly without degradation. Demonstrates good scalability and stable operation under moderate load.\"\n    },\n    \"test_results\": {\n      \"successes\": [\n        \"Fast response time (<100ms) achieved consistently\",\n        \"Smooth handling of 50 concurrent users without performance issues\",\n        \"Successful installation via npm on Ubuntu 22.04\",\n        \"Stable bot operation during concurrent user testing\"\n      ],\n      \"failures\": [],\n      \"edge_cases\": [\n        \"Scalability beyond 50 concurrent users not tested\",\n        \"Long-running operation performance not documented\",\n        \"High-frequency command spam handling not tested\",\n        \"Network interruption recovery not documented\"\n      ]\n    },\n    \"issues_bugs\": [],\n    \"user_experience\": {\n      \"ease_of_use\": \"Discord.js provides straightforward installation process. Single npm command installation indicates developer-friendly setup.\",\n      \"learning_curve\": \"Not extensively documented in test notes. Discord.js generally has moderate learning curve with good community support.\",\n      \"documentation_quality\": \"Not evaluated in test notes. Discord.js typically offers comprehensive official documentation and examples.\"\n    },\n    \"recommendations\": [\n      \"Document specific Node.js version used for reproducibility\",\n      \"Implement monitoring tools to track resource usage over time\",\n      \"Test scalability with higher concurrent user counts (100+, 500+)\",\n      \"Implement proper error handling and logging mechanisms\",\n      \"Set up automated testing for command functionality\",\n      \"Consider implementing rate limiting to prevent abuse\",\n      \"Test bot behavior during network interruptions and reconnection\",\n      \"Implement graceful shutdown procedures\",\n      \"Use environment variables for sensitive configuration\",\n      \"Set up PM2 or similar process manager for production deployment\",\n      \"Conduct stress testing to identify performance bottlenecks\",\n      \"Document all bot commands and their expected behavior\"\n    ],\n    \"summary\": \"Discord bot testing on Ubuntu 22.04 with 16GB RAM shows excellent performance characteristics. Installation via npm install discord.js is straightforward and quick. The bot demonstrates impressive response times under 100ms and handles 50 concurrent users smoothly without performance degradation. The test confirms the bot is production-ready for moderate-scale deployments. However, additional testing is recommended for higher user loads, edge cases, and long-term reliability. Overall, the discord.js implementation shows strong performance and stability for typical Discord bot applications.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Test Documentation Agent\",\n    \"timestamp\": \"2024-12-19T10:30:00Z\"\n  }\n}\n```"
+  },
+  "test_passed": false
+}

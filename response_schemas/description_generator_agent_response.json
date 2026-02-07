@@ -1,0 +1,200 @@
+{
+  "agent_name": "Description Generator Agent",
+  "agent_id": "69871095fab98c022744c8bf",
+  "agent_purpose": "description_generation",
+  "description": "Creates formatted YouTube video descriptions with links, timestamps, credits, and documentation references",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "video_title_suggestion": "string",
+      "description_text": "string",
+      "description_sections": {
+        "introduction": "string",
+        "timestamps": [
+          "string"
+        ],
+        "about": "string",
+        "links": {
+          "official_docs": [
+            "string"
+          ],
+          "github": [
+            "string"
+          ],
+          "tutorials": [
+            "string"
+          ],
+          "community": [
+            "string"
+          ]
+        },
+        "system_requirements": "string",
+        "credits": "string",
+        "hashtags": [
+          "string"
+        ],
+        "footer": "string"
+      },
+      "character_count": "number",
+      "seo_keywords": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "video_title_suggestion": "Top 5 Discord Bots to Use in 2024: Must-Have Bots for Every Server!",
+      "description_text": "\ud83d\ude80 Discover the Top 5 Discord Bots in 2024!\n\nAre you looking to supercharge your Discord server in 2024? In this video, we break down the best Discord bots that can help you manage, entertain, and engage your community. From moderation tools to fun games, these bots will transform your server experience!\n\n---\n\n\u23f0 TIMESTAMPS\n00:00 - Introduction\n01:10 - Bot #1: MEE6\n03:15 - Bot #2: Dyno\n05:20 - Bot #3: Dank Memer\n07:30 - Bot #4: Carl-bot\n09:45 - Bot #5: Pok\u00e9two\n11:55 - Final Thoughts\n\n---\n\n\ud83d\udccb ABOUT THIS VIDEO\nIn this video, we'll explore the top 5 Discord bots for 2024, providing details on their features and why they're essential for your server. Whether you're looking for advanced moderation, custom commands, entertainment options, or easy server management, you'll find the perfect bot here. All featured bots come with active support and regular updates from their development teams!\n\n---\n\n\ud83d\udd17 LINKS & RESOURCES\n\nOfficial Documentation\n- [MEE6 Docs](https://help.mee6.xyz/)\n- [Dyno Documentation](https://wiki.dyno.gg/)\n- [Dank Memer Docs](https://dankmemer.lol/commands)\n- [Carl-bot Docs](https://docs.carl.gg/)\n- [Pok\u00e9two Docs](https://poketwo.net/docs)\n\nGitHub Repositories\n- [MEE6 GitHub](https://github.com/mee6)\n- [Dyno GitHub](https://github.com/DynoCC)\n- [Dank Memer GitHub](https://github.com/DankMemer)\n- [Carl-bot GitHub](https://github.com/CarlGroth/Carl-bot)\n- [Pok\u00e9two GitHub](https://github.com/Hydroxycinnamaldehyde/poketwo)\n\nTutorials & Guides\n- [How to Add MEE6 to Your Server](https://www.youtube.com/watch?v=mee6-add)\n- [Dyno Bot Setup Guide](https://dyno.gg/setup)\n- [Ultimate Dank Memer Tutorial](https://www.youtube.com/watch?v=dankmemer-guide)\n- [Carl-bot Command Guide](https://www.youtube.com/watch?v=carlbot-guide)\n- [Pok\u00e9two Tips & Tricks](https://www.youtube.com/watch?v=poketwo-tips)\n\nCommunity Resources\n- [Discord Bot List](https://top.gg/)\n- [Discord Developers Portal](https://discord.com/developers/applications)\n---\n\n\ud83d\udcbb SYSTEM REQUIREMENTS\n- Active Discord Server\n- Admin privileges to add/manage bots\n- Internet access and updated Discord app\n\n---\n\n\ud83d\ude4c CREDITS & ATTRIBUTIONS  \n- Huge thanks to the developers behind MEE6, Dyno, Dank Memer, Carl-bot, and Pok\u00e9two!  \n- Video research and narration: [Your Channel Name]  \n- Music: [License Info/Source if used]\n\n---\n\n#\ufe0f\u20e3 HASHTAGS & KEYWORDS\n#DiscordBots #Discord2024 #BestDiscordBots #ServerManagement #MEE6 #Dyno #DankMemer #CarlBot #Poketwo #DiscordGuide \n\nSEO Keywords: discord bots 2024, best discord bots, top discord bots, discord server management, moderation bots\n\n---\n\n\ud83d\udc4d Enjoyed the video? Subscribe for more server tips, bot guides, and Discord updates!  \n\ud83d\udd14 Hit the bell to stay notified of our latest uploads. Join our community and level up your Discord server today!\n",
+      "description_sections": {
+        "introduction": "\ud83d\ude80 Discover the Top 5 Discord Bots in 2024!\n\nAre you looking to supercharge your Discord server in 2024? In this video, we break down the best Discord bots that can help you manage, entertain, and engage your community. From moderation tools to fun games, these bots will transform your server experience!",
+        "timestamps": [
+          "00:00 - Introduction",
+          "01:10 - Bot #1: MEE6",
+          "03:15 - Bot #2: Dyno",
+          "05:20 - Bot #3: Dank Memer",
+          "07:30 - Bot #4: Carl-bot",
+          "09:45 - Bot #5: Pok\u00e9two",
+          "11:55 - Final Thoughts"
+        ],
+        "about": "In this video, we'll explore the top 5 Discord bots for 2024, providing details on their features and why they're essential for your server. Whether you're looking for advanced moderation, custom commands, entertainment options, or easy server management, you'll find the perfect bot here. All featured bots come with active support and regular updates from their development teams!",
+        "links": {
+          "official_docs": [
+            "[MEE6 Docs](https://help.mee6.xyz/)",
+            "[Dyno Documentation](https://wiki.dyno.gg/)",
+            "[Dank Memer Docs](https://dankmemer.lol/commands)",
+            "[Carl-bot Docs](https://docs.carl.gg/)",
+            "[Pok\u00e9two Docs](https://poketwo.net/docs)"
+          ],
+          "github": [
+            "[MEE6 GitHub](https://github.com/mee6)",
+            "[Dyno GitHub](https://github.com/DynoCC)",
+            "[Dank Memer GitHub](https://github.com/DankMemer)",
+            "[Carl-bot GitHub](https://github.com/CarlGroth/Carl-bot)",
+            "[Pok\u00e9two GitHub](https://github.com/Hydroxycinnamaldehyde/poketwo)"
+          ],
+          "tutorials": [
+            "[How to Add MEE6 to Your Server](https://www.youtube.com/watch?v=mee6-add)",
+            "[Dyno Bot Setup Guide](https://dyno.gg/setup)",
+            "[Ultimate Dank Memer Tutorial](https://www.youtube.com/watch?v=dankmemer-guide)",
+            "[Carl-bot Command Guide](https://www.youtube.com/watch?v=carlbot-guide)",
+            "[Pok\u00e9two Tips & Tricks](https://www.youtube.com/watch?v=poketwo-tips)"
+          ],
+          "community": [
+            "[Discord Bot List](https://top.gg/)",
+            "[Discord Developers Portal](https://discord.com/developers/applications)"
+          ]
+        },
+        "system_requirements": "- Active Discord Server\n- Admin privileges to add/manage bots\n- Internet access and updated Discord app",
+        "credits": "\ud83d\ude4c CREDITS & ATTRIBUTIONS  \n- Huge thanks to the developers behind MEE6, Dyno, Dank Memer, Carl-bot, and Pok\u00e9two!  \n- Video research and narration: [Your Channel Name]  \n- Music: [License Info/Source if used]",
+        "hashtags": [
+          "#DiscordBots",
+          "#Discord2024",
+          "#BestDiscordBots",
+          "#ServerManagement",
+          "#MEE6",
+          "#Dyno",
+          "#DankMemer",
+          "#CarlBot",
+          "#Poketwo",
+          "#DiscordGuide"
+        ],
+        "footer": "\ud83d\udc4d Enjoyed the video? Subscribe for more server tips, bot guides, and Discord updates!  \n\ud83d\udd14 Hit the bell to stay notified of our latest uploads. Join our community and level up your Discord server today!"
+      },
+      "character_count": 2272,
+      "seo_keywords": [
+        "discord bots 2024",
+        "best discord bots",
+        "top discord bots",
+        "discord server management",
+        "moderation bots"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Description Generator Agent",
+      "timestamp": "2024-06-11T14:19:28Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:19:29.297396",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "video_title_suggestion": "Top 5 Discord Bots to Use in 2024: Must-Have Bots for Every Server!",
+      "description_text": "\ud83d\ude80 Discover the Top 5 Discord Bots in 2024!\n\nAre you looking to supercharge your Discord server in 2024? In this video, we break down the best Discord bots that can help you manage, entertain, and engage your community. From moderation tools to fun games, these bots will transform your server experience!\n\n---\n\n\u23f0 TIMESTAMPS\n00:00 - Introduction\n01:10 - Bot #1: MEE6\n03:15 - Bot #2: Dyno\n05:20 - Bot #3: Dank Memer\n07:30 - Bot #4: Carl-bot\n09:45 - Bot #5: Pok\u00e9two\n11:55 - Final Thoughts\n\n---\n\n\ud83d\udccb ABOUT THIS VIDEO\nIn this video, we'll explore the top 5 Discord bots for 2024, providing details on their features and why they're essential for your server. Whether you're looking for advanced moderation, custom commands, entertainment options, or easy server management, you'll find the perfect bot here. All featured bots come with active support and regular updates from their development teams!\n\n---\n\n\ud83d\udd17 LINKS & RESOURCES\n\nOfficial Documentation\n- [MEE6 Docs](https://help.mee6.xyz/)\n- [Dyno Documentation](https://wiki.dyno.gg/)\n- [Dank Memer Docs](https://dankmemer.lol/commands)\n- [Carl-bot Docs](https://docs.carl.gg/)\n- [Pok\u00e9two Docs](https://poketwo.net/docs)\n\nGitHub Repositories\n- [MEE6 GitHub](https://github.com/mee6)\n- [Dyno GitHub](https://github.com/DynoCC)\n- [Dank Memer GitHub](https://github.com/DankMemer)\n- [Carl-bot GitHub](https://github.com/CarlGroth/Carl-bot)\n- [Pok\u00e9two GitHub](https://github.com/Hydroxycinnamaldehyde/poketwo)\n\nTutorials & Guides\n- [How to Add MEE6 to Your Server](https://www.youtube.com/watch?v=mee6-add)\n- [Dyno Bot Setup Guide](https://dyno.gg/setup)\n- [Ultimate Dank Memer Tutorial](https://www.youtube.com/watch?v=dankmemer-guide)\n- [Carl-bot Command Guide](https://www.youtube.com/watch?v=carlbot-guide)\n- [Pok\u00e9two Tips & Tricks](https://www.youtube.com/watch?v=poketwo-tips)\n\nCommunity Resources\n- [Discord Bot List](https://top.gg/)\n- [Discord Developers Portal](https://discord.com/developers/applications)\n---\n\n\ud83d\udcbb SYSTEM REQUIREMENTS\n- Active Discord Server\n- Admin privileges to add/manage bots\n- Internet access and updated Discord app\n\n---\n\n\ud83d\ude4c CREDITS & ATTRIBUTIONS  \n- Huge thanks to the developers behind MEE6, Dyno, Dank Memer, Carl-bot, and Pok\u00e9two!  \n- Video research and narration: [Your Channel Name]  \n- Music: [License Info/Source if used]\n\n---\n\n#\ufe0f\u20e3 HASHTAGS & KEYWORDS\n#DiscordBots #Discord2024 #BestDiscordBots #ServerManagement #MEE6 #Dyno #DankMemer #CarlBot #Poketwo #DiscordGuide \n\nSEO Keywords: discord bots 2024, best discord bots, top discord bots, discord server management, moderation bots\n\n---\n\n\ud83d\udc4d Enjoyed the video? Subscribe for more server tips, bot guides, and Discord updates!  \n\ud83d\udd14 Hit the bell to stay notified of our latest uploads. Join our community and level up your Discord server today!\n",
+      "description_sections": {
+        "introduction": "\ud83d\ude80 Discover the Top 5 Discord Bots in 2024!\n\nAre you looking to supercharge your Discord server in 2024? In this video, we break down the best Discord bots that can help you manage, entertain, and engage your community. From moderation tools to fun games, these bots will transform your server experience!",
+        "timestamps": [
+          "00:00 - Introduction",
+          "01:10 - Bot #1: MEE6",
+          "03:15 - Bot #2: Dyno",
+          "05:20 - Bot #3: Dank Memer",
+          "07:30 - Bot #4: Carl-bot",
+          "09:45 - Bot #5: Pok\u00e9two",
+          "11:55 - Final Thoughts"
+        ],
+        "about": "In this video, we'll explore the top 5 Discord bots for 2024, providing details on their features and why they're essential for your server. Whether you're looking for advanced moderation, custom commands, entertainment options, or easy server management, you'll find the perfect bot here. All featured bots come with active support and regular updates from their development teams!",
+        "links": {
+          "official_docs": [
+            "[MEE6 Docs](https://help.mee6.xyz/)",
+            "[Dyno Documentation](https://wiki.dyno.gg/)",
+            "[Dank Memer Docs](https://dankmemer.lol/commands)",
+            "[Carl-bot Docs](https://docs.carl.gg/)",
+            "[Pok\u00e9two Docs](https://poketwo.net/docs)"
+          ],
+          "github": [
+            "[MEE6 GitHub](https://github.com/mee6)",
+            "[Dyno GitHub](https://github.com/DynoCC)",
+            "[Dank Memer GitHub](https://github.com/DankMemer)",
+            "[Carl-bot GitHub](https://github.com/CarlGroth/Carl-bot)",
+            "[Pok\u00e9two GitHub](https://github.com/Hydroxycinnamaldehyde/poketwo)"
+          ],
+          "tutorials": [
+            "[How to Add MEE6 to Your Server](https://www.youtube.com/watch?v=mee6-add)",
+            "[Dyno Bot Setup Guide](https://dyno.gg/setup)",
+            "[Ultimate Dank Memer Tutorial](https://www.youtube.com/watch?v=dankmemer-guide)",
+            "[Carl-bot Command Guide](https://www.youtube.com/watch?v=carlbot-guide)",
+            "[Pok\u00e9two Tips & Tricks](https://www.youtube.com/watch?v=poketwo-tips)"
+          ],
+          "community": [
+            "[Discord Bot List](https://top.gg/)",
+            "[Discord Developers Portal](https://discord.com/developers/applications)"
+          ]
+        },
+        "system_requirements": "- Active Discord Server\n- Admin privileges to add/manage bots\n- Internet access and updated Discord app",
+        "credits": "\ud83d\ude4c CREDITS & ATTRIBUTIONS  \n- Huge thanks to the developers behind MEE6, Dyno, Dank Memer, Carl-bot, and Pok\u00e9two!  \n- Video research and narration: [Your Channel Name]  \n- Music: [License Info/Source if used]",
+        "hashtags": [
+          "#DiscordBots",
+          "#Discord2024",
+          "#BestDiscordBots",
+          "#ServerManagement",
+          "#MEE6",
+          "#Dyno",
+          "#DankMemer",
+          "#CarlBot",
+          "#Poketwo",
+          "#DiscordGuide"
+        ],
+        "footer": "\ud83d\udc4d Enjoyed the video? Subscribe for more server tips, bot guides, and Discord updates!  \n\ud83d\udd14 Hit the bell to stay notified of our latest uploads. Join our community and level up your Discord server today!"
+      },
+      "character_count": 2272,
+      "seo_keywords": [
+        "discord bots 2024",
+        "best discord bots",
+        "top discord bots",
+        "discord server management",
+        "moderation bots"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Description Generator Agent",
+      "timestamp": "2024-06-11T14:19:28Z"
+    }
+  },
+  "test_passed": true
+}

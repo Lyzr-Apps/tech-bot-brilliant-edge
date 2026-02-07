@@ -1,0 +1,103 @@
+{
+  "workflow_name": "TechBot Research & Documentation Hub",
+  "description": "Research and documentation platform for YouTube tech content creators. Automates discovering latest bots/tech innovations, testing them, documenting results, and generating video description content.",
+  "architecture_pattern": "Manager-Subagent + Independent Agent (Hybrid)",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Research Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "research_coordinator_manager",
+      "type": "Agent",
+      "label": "Research Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6987106995ac4b14be0039e5",
+      "agent_type": "manager",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "tech_discovery_agent",
+      "type": "Agent",
+      "label": "Tech Discovery Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987100736278c48a899e751",
+      "agent_type": "sub_agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "test_documentation_agent",
+      "type": "Agent",
+      "label": "Test Documentation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987101f9d07c5048efb4c88",
+      "agent_type": "sub_agent",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5"
+    },
+    {
+      "id": "link_aggregator_agent",
+      "type": "Agent",
+      "label": "Link Aggregator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6987104e95ac4b14be0039de",
+      "agent_type": "sub_agent",
+      "provider": "Perplexity",
+      "model": "sonar-pro"
+    },
+    {
+      "id": "description_generator_agent",
+      "type": "Agent",
+      "label": "Description Generator Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69871095fab98c022744c8bf",
+      "agent_type": "independent",
+      "provider": "OpenAI",
+      "model": "gpt-4.1"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Research Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "research_coordinator_manager"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "tech_discovery_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "test_documentation_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "link_aggregator_agent"
+    },
+    {
+      "source": "research_coordinator_manager",
+      "target": "description_generator_agent"
+    },
+    {
+      "source": "description_generator_agent",
+      "target": "output_node"
+    }
+  ],
+  "user_flow": [
+    "User enters technology/bot topic + optional test notes",
+    "Clicks 'Start Research' → Manager orchestrates all sub-agents",
+    "System displays research progress",
+    "User reviews comprehensive findings on Review Screen",
+    "User clicks 'Generate Description' → Description Generator creates YouTube-ready doc",
+    "User previews/downloads final document"
+  ]
+}

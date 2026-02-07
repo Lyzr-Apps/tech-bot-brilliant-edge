@@ -1,0 +1,313 @@
+{
+  "agent_name": "Link Aggregator Agent",
+  "agent_id": "6987104e95ac4b14be0039de",
+  "agent_purpose": "link_aggregation",
+  "description": "Collects and validates official documentation, GitHub repositories, tutorials, and related resources",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "topic": "string",
+      "official_documentation": [
+        {
+          "title": "string",
+          "url": "string",
+          "description": "string"
+        }
+      ],
+      "github_repositories": [
+        {
+          "title": "string",
+          "url": "string",
+          "description": "string",
+          "stars": "string"
+        }
+      ],
+      "tutorials_guides": [
+        {
+          "title": "string",
+          "url": "string",
+          "type": "string",
+          "description": "string"
+        }
+      ],
+      "video_content": [
+        {
+          "title": "string",
+          "url": "string",
+          "description": "string"
+        }
+      ],
+      "community_resources": [
+        {
+          "platform": "string",
+          "title": "string",
+          "url": "string",
+          "description": "string"
+        }
+      ],
+      "related_tools": [
+        {
+          "title": "string",
+          "url": "string",
+          "relationship": "string"
+        }
+      ],
+      "news_updates": [
+        {
+          "title": "string",
+          "url": "string",
+          "description": "string"
+        }
+      ],
+      "summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "topic": "Discord.js and popular Discord bots",
+      "official_documentation": [
+        {
+          "title": "Discord.js Guide",
+          "url": "https://discordjs.guide/",
+          "description": "Comprehensive guide to help you get started with Discord.js and develop your own Discord bots."
+        },
+        {
+          "title": "Discord.js API Documentation",
+          "url": "https://discord.js.org/#/docs/main/stable/general/welcome",
+          "description": "Official API reference for Discord.js, detailing all functionalities and modules available."
+        }
+      ],
+      "github_repositories": [
+        {
+          "title": "discord.js",
+          "url": "https://github.com/discordjs/discord.js",
+          "description": "The main library for interacting with the Discord API using Node.js.",
+          "stars": "22k"
+        },
+        {
+          "title": "Eris",
+          "url": "https://github.com/atisawd/Eris",
+          "description": "A powerful yet lightweight alternative to Discord.js for building Discord bots.",
+          "stars": "4k"
+        },
+        {
+          "title": "discord.js-commando",
+          "url": "https://github.com/discordjs/Commando",
+          "description": "A framework for building Discord bots with discord.js, providing command handling.",
+          "stars": "3k"
+        },
+        {
+          "title": "discord-bots-frontend",
+          "url": "https://github.com/discord-bots/discord-bots-frontend",
+          "description": "Frontend for discovering and managing Discord bots.",
+          "stars": "1k"
+        }
+      ],
+      "tutorials_guides": [
+        {
+          "title": "Getting Started with Discord.js",
+          "url": "https://discordjs.guide/preparations/installation.html",
+          "type": "written",
+          "description": "Step-by-step guide to set up and start using Discord.js for creating bots."
+        },
+        {
+          "title": "Creating a Discord Bot with Discord.js",
+          "url": "https://www.freecodecamp.org/news/create-a-discord-bot-with-discord-js/",
+          "type": "written",
+          "description": "A comprehensive tutorial on building a Discord bot using Discord.js from scratch."
+        },
+        {
+          "title": "Discord.js Crash Course",
+          "url": "https://www.youtube.com/watch?v=8Uo1qv2K2Xg",
+          "type": "video",
+          "description": "A crash course video to learn the basics of Discord.js in under an hour."
+        }
+      ],
+      "video_content": [
+        {
+          "title": "Learn Discord.js in 10 Minutes",
+          "url": "https://www.youtube.com/watch?v=Rm6tDN3PRWU",
+          "description": "A quick introduction to Discord.js and its functionalities."
+        },
+        {
+          "title": "Discord.js Bot Tutorial Series",
+          "url": "https://www.youtube.com/c/CodeLyon",
+          "description": "A series covering multiple aspects of bot development using Discord.js."
+        }
+      ],
+      "community_resources": [
+        {
+          "platform": "Discord",
+          "title": "Discord.js Community",
+          "url": "https://discord.com/invite/bRCvFy9",
+          "description": "Official Discord server for discord.js users to ask questions and share information."
+        },
+        {
+          "platform": "Reddit",
+          "title": "r/Discord_Bots",
+          "url": "https://www.reddit.com/r/Discord_Bots/",
+          "description": "A subreddit dedicated to sharing and discussing Discord bots."
+        },
+        {
+          "platform": "Stack Overflow",
+          "title": "Discord.js Questions",
+          "url": "https://stackoverflow.com/questions/tagged/discord.js",
+          "description": "Q&A forum where you can ask specific questions about Discord.js."
+        }
+      ],
+      "related_tools": [
+        {
+          "title": "Mongoose",
+          "url": "https://mongoosejs.com/",
+          "relationship": "A MongoDB object modeling tool for Node.js, often used with Discord.js for data management."
+        },
+        {
+          "title": "Node.js",
+          "url": "https://nodejs.org/",
+          "relationship": "The JavaScript runtime environment on which Discord.js runs."
+        }
+      ],
+      "news_updates": [
+        {
+          "title": "Discord.js Blog",
+          "url": "https://discordjs.org/#/docs/main/stable/general/welcome",
+          "description": "Official blog providing updates, announcements, and news related to Discord.js."
+        }
+      ],
+      "summary": "A curated collection of resources for getting started and mastering Discord.js, including official documentation, GitHub repositories, tutorials, video content, community resources, and related tools."
+    },
+    "metadata": {
+      "agent_name": "Link Aggregator Agent",
+      "timestamp": "2023-10-02T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-07T10:19:04.145114",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "topic": "Discord.js and popular Discord bots",
+      "official_documentation": [
+        {
+          "title": "Discord.js Guide",
+          "url": "https://discordjs.guide/",
+          "description": "Comprehensive guide to help you get started with Discord.js and develop your own Discord bots."
+        },
+        {
+          "title": "Discord.js API Documentation",
+          "url": "https://discord.js.org/#/docs/main/stable/general/welcome",
+          "description": "Official API reference for Discord.js, detailing all functionalities and modules available."
+        }
+      ],
+      "github_repositories": [
+        {
+          "title": "discord.js",
+          "url": "https://github.com/discordjs/discord.js",
+          "description": "The main library for interacting with the Discord API using Node.js.",
+          "stars": "22k"
+        },
+        {
+          "title": "Eris",
+          "url": "https://github.com/atisawd/Eris",
+          "description": "A powerful yet lightweight alternative to Discord.js for building Discord bots.",
+          "stars": "4k"
+        },
+        {
+          "title": "discord.js-commando",
+          "url": "https://github.com/discordjs/Commando",
+          "description": "A framework for building Discord bots with discord.js, providing command handling.",
+          "stars": "3k"
+        },
+        {
+          "title": "discord-bots-frontend",
+          "url": "https://github.com/discord-bots/discord-bots-frontend",
+          "description": "Frontend for discovering and managing Discord bots.",
+          "stars": "1k"
+        }
+      ],
+      "tutorials_guides": [
+        {
+          "title": "Getting Started with Discord.js",
+          "url": "https://discordjs.guide/preparations/installation.html",
+          "type": "written",
+          "description": "Step-by-step guide to set up and start using Discord.js for creating bots."
+        },
+        {
+          "title": "Creating a Discord Bot with Discord.js",
+          "url": "https://www.freecodecamp.org/news/create-a-discord-bot-with-discord-js/",
+          "type": "written",
+          "description": "A comprehensive tutorial on building a Discord bot using Discord.js from scratch."
+        },
+        {
+          "title": "Discord.js Crash Course",
+          "url": "https://www.youtube.com/watch?v=8Uo1qv2K2Xg",
+          "type": "video",
+          "description": "A crash course video to learn the basics of Discord.js in under an hour."
+        }
+      ],
+      "video_content": [
+        {
+          "title": "Learn Discord.js in 10 Minutes",
+          "url": "https://www.youtube.com/watch?v=Rm6tDN3PRWU",
+          "description": "A quick introduction to Discord.js and its functionalities."
+        },
+        {
+          "title": "Discord.js Bot Tutorial Series",
+          "url": "https://www.youtube.com/c/CodeLyon",
+          "description": "A series covering multiple aspects of bot development using Discord.js."
+        }
+      ],
+      "community_resources": [
+        {
+          "platform": "Discord",
+          "title": "Discord.js Community",
+          "url": "https://discord.com/invite/bRCvFy9",
+          "description": "Official Discord server for discord.js users to ask questions and share information."
+        },
+        {
+          "platform": "Reddit",
+          "title": "r/Discord_Bots",
+          "url": "https://www.reddit.com/r/Discord_Bots/",
+          "description": "A subreddit dedicated to sharing and discussing Discord bots."
+        },
+        {
+          "platform": "Stack Overflow",
+          "title": "Discord.js Questions",
+          "url": "https://stackoverflow.com/questions/tagged/discord.js",
+          "description": "Q&A forum where you can ask specific questions about Discord.js."
+        }
+      ],
+      "related_tools": [
+        {
+          "title": "Mongoose",
+          "url": "https://mongoosejs.com/",
+          "relationship": "A MongoDB object modeling tool for Node.js, often used with Discord.js for data management."
+        },
+        {
+          "title": "Node.js",
+          "url": "https://nodejs.org/",
+          "relationship": "The JavaScript runtime environment on which Discord.js runs."
+        }
+      ],
+      "news_updates": [
+        {
+          "title": "Discord.js Blog",
+          "url": "https://discordjs.org/#/docs/main/stable/general/welcome",
+          "description": "Official blog providing updates, announcements, and news related to Discord.js."
+        }
+      ],
+      "summary": "A curated collection of resources for getting started and mastering Discord.js, including official documentation, GitHub repositories, tutorials, video content, community resources, and related tools."
+    },
+    "metadata": {
+      "agent_name": "Link Aggregator Agent",
+      "timestamp": "2023-10-02T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}
